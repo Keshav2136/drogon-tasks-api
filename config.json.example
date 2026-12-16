@@ -1,0 +1,10 @@
+{
+  "listeners": [{ "address": "127.0.0.1", "port": 8080, "https": false }],
+  "db_clients": [{
+    "name": "default", "rdbms": "postgresql",
+    "host": "127.0.0.1", "port": 5432, "dbname": "tasks",
+    "user": "tasks", "passwd": "CHANGE_ME", "is_fast": false,
+    "connection_number": 4
+  }],
+  "app": { "threads_num": 4, "log_level": "INFO" }
+}
